@@ -29,7 +29,7 @@ filter_lines 'Fail stanza change' do
   sensitive false
   filters(
     [
-      { stanza:  ['test2!test', { line1: 'false' }] },
+      { stanza: ['test2!test', { line1: 'false' }] },
     ]
   )
 end
